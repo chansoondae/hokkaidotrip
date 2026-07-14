@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0369a1;
+  --primary-soft: #e0f2fe;
+  --accent: #7c3aed;
+  --neutral-bg: #f8fafc;
+  --neutral-card: #ffffff;
+  --neutral-border: #e2e8f0;
+  --neutral-text: #0f172a;
+  --neutral-sub: #64748b;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--neutral-bg);
+  color: var(--neutral-text);
+  overflow-x: hidden;
+}
+
+@media print {
+  header, nav, .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  main {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}
