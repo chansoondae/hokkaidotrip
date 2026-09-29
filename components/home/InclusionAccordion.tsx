@@ -1,5 +1,5 @@
-const included = ["숙박 3박 (호시노 리조트 토마무 2박 · 삿포로 호텔 바이 그랑벨 1박)", "전용버스", "여행자보험", "포함 식사", "TAX 포함"];
-const excluded = ["국제 항공권", "1일차 중식", "개인 쇼핑비", "매너팁"];
+const included = ["숙박 3박 (호시노 리조트 토마무 2박 · 삿포로 호텔 바이 그랑벨 1박)", "전용버스", "포함 식사", "TAX 포함"];
+const excluded = ["국제 항공권", "여행자보험", "1일차 중식", "개인 쇼핑비", "매너팁"];
 
 function Section({ title, items, type }: { title: string; items: string[]; type: "included" | "excluded" }) {
   return (

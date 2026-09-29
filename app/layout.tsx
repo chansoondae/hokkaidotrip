@@ -6,7 +6,7 @@ import { FontSizeProvider } from "@/components/FontSizeProvider";
 
 export const metadata: Metadata = {
   title: "홋카이도 아트 투어 3박4일",
-  description: "2026.07.16 ~ 07.19 몽트래블 홋카이도 투어 일정표",
+  description: "몽트래블 홋카이도 투어 일정표 (3차팀 10.17~10.20 · 4차팀 10.22~10.25)",
   icons: {
     icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>",
   },

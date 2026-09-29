@@ -1,15 +1,16 @@
 import Link from "next/link";
 
 interface Props {
+  team: string;
   day: number;
   date: string;
   spots: string[];
   imagePath: string;
 }
 
-export function DayHighlightCard({ day, date, spots }: Props) {
+export function DayHighlightCard({ team, day, date, spots }: Props) {
   return (
-    <Link href={`/day/${day}`}>
+    <Link href={`/${team}/day/${day}`}>
       <div className="bg-white rounded-2xl overflow-hidden shadow-sm border border-neutral-100 active:scale-[0.98] transition-transform">
         <div className="h-24 bg-gradient-to-r from-orange-100 to-pink-100 flex items-center justify-center">
           <span className="text-4xl">

@@ -7,7 +7,7 @@ export function ContactCTA() {
       <h2 className="text-lg font-bold text-slate-900">연락처</h2>
       <p className="text-sm text-slate-500">궁금하신 사항은 아래로 연락해 주세요.</p>
       <div className="flex flex-col gap-3">
-        <PhoneButton phone="010-5663-5153" label="인솔자 차순 010-5663-5153" />
+        <PhoneButton phone="010-4722-5319" label="인솔자 임길원 010-4722-5319" />
         <PhoneButton phone="010-2637-3411" label="가이드 권희수 010-2637-3411" />
         <ExternalLinkButton href="http://pf.kakao.com/_gIxlNb/chat" label="카카오채널 아트프렌즈" />
       </div>

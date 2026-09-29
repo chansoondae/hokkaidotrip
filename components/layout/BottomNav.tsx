@@ -2,22 +2,26 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Plane, Bus, Mountain, PlaneLanding, Info } from "lucide-react";
+import { useTeam } from "@/components/layout/useTeam";
 
 const tabs = [
-  { href: "/day/1", icon: Plane, label: "1일차" },
-  { href: "/day/2", icon: Bus, label: "2일차" },
-  { href: "/day/3", icon: Mountain, label: "3일차" },
-  { href: "/day/4", icon: PlaneLanding, label: "4일차" },
-  { href: "/info", icon: Info, label: "정보" },
+  { path: "/day/1", icon: Plane, label: "1일차" },
+  { path: "/day/2", icon: Bus, label: "2일차" },
+  { path: "/day/3", icon: Mountain, label: "3일차" },
+  { path: "/day/4", icon: PlaneLanding, label: "4일차" },
+  { path: "/info", icon: Info, label: "정보" },
 ];
 
 export function BottomNav() {
   const pathname = usePathname();
+  const team = useTeam();
+  if (!team) return null;
   return (
     <nav className="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
       <div className="max-w-lg mx-auto flex">
-        {tabs.map(({ href, icon: Icon, label }) => {
+        {tabs.map(({ path, icon: Icon, label }) => {
+          const href = `/${team}${path}`;
           const active = pathname === href;
           return (
             <Link
